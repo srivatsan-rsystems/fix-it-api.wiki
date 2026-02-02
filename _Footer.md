@@ -1,1 +1,0 @@
-### Copyright R Systems@2026
